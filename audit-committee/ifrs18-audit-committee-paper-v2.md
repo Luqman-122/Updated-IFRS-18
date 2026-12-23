@@ -70,7 +70,7 @@ The tax line is therefore both the least certain and the most sensitive. Only in
 - **Expenses by nature.** Depreciation (280), amortisation (20), employee benefits (1,150) and inventory write-downs (45) must be shown by line [1, para 83]. The split is not yet available for depreciation and employee benefits.
 - **"Other" lines.** The label is allowed only when nothing more informative fits [1, B25]. Today's "other income" (310) and "other expenses" (95) will be split.
 
-Because these are in the notes, they come within the annual audit.
+The first two are new notes to the accounts, so they come within the annual audit.
 
 ## 6. Risks and controls
 
