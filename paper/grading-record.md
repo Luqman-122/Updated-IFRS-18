@@ -47,3 +47,15 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 9.5 | Terms are explained before use and used the same way |
 
 **Average 9.5.** Still open: an independent review by ChatGPT (which should not be shown these grades) and the participant's own check of the key facts.
+
+## Round 4: fresh re-grade of v2
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.0 | Lower than round 3, which missed two points. Action 2 describes the listed subtotal as before depreciation and amortisation, but paragraph 118(b) also includes IAS 36 impairments. The first statements about IFRS 18 in the summary have no reference |
+| Application to Saher | 9.5 | All totals and ratios agree by script |
+| Usefulness to the CFO | 9.5 | No change |
+| Coverage | 9.5 | No change |
+| Clarity | 9.5 | No change |
+
+**Average 9.4.** One area is below 9.5.
