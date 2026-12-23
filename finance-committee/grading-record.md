@@ -34,3 +34,14 @@ Grades are Claude's own, out of 10, against the areas in `brief.md`. They are no
 | Brevity and clarity | 9.2 | EBITDA is never spelled out, and two cells in the results table are blank without a reason |
 
 **Average 9.3.** Round 2 was too generous on decision value.
+
+## Round 4: final (v3)
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.5 | C4 reference and S.R.O. date added. Not a 10: IAS 7 and IAS 34 paragraph numbers come from audit firm guidance |
+| Agreement with the CFO paper | 9.5 | Shared figures, dates and recommendations match v4. Not a 10: the budget decision and the 3.75 limit are new here |
+| Decision value | 9.5 | Section 4 now gives the case for decision 2, and the scenarios state their size (about 10% and 15%). Not a 10: the loan agreement has not been seen |
+| Brevity and clarity | 9.5 | EBITDA spelled out, blank cells explained, still 3 pages and about 1,040 words |
+
+**Average 9.5.** All five checks in the brief pass. Still open: an independent review.

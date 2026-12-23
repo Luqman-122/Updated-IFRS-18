@@ -6,7 +6,7 @@
 
 **Date:** 23 December 2026
 
-**Amounts:** Rs million, year ended 30 June 2026. Saher is a fictional company. Restated figures are our own analysis.
+**Amounts:** Rs million, year ended 30 June 2026. Saher is a fictional company. Restated figures are our own analysis. EBITDA is earnings before interest, tax, depreciation and amortisation.
 
 ## 1. What we ask the committee to approve
 
@@ -22,7 +22,7 @@
 
 ## 2. What is changing
 
-IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [1, C1 and C8]. SECP has notified it for Pakistan through S.R.O. 2444(I)/2025 [2]. Saher's first quarterly report under it is for September 2027, and its first annual statements are for the year ending 30 June 2028. The year now in progress must be restated as the comparative [1, C2–C3].
+IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [1, C1 and C8]. SECP has notified it for Pakistan through S.R.O. 2444(I)/2025, dated 12 December 2025 [2]. Saher's first quarterly report with the new subtotals is for September 2027 [1, C4], and its first annual statements are for the year ending 30 June 2028. The year now in progress must be restated as the comparative [1, C2–C3].
 
 Income from deposits, T-bills and listed shares moves out of operating profit into a new investing category [1, para 53]. In the cash flow statement, interest paid (395) moves from operating to financing, and interest and dividends received (175) move from operating to investing [3, p. 42, citing IAS 7.34A]. That is why reported operating cash flow rises by 220.
 
@@ -32,8 +32,8 @@ Income from deposits, T-bills and listed shares moves out of operating profit in
 | EBITDA, if rebuilt on operating profit | 2,145 | 1,965 | (180) |
 | Profit before taxation | 1,510 | 1,510 | – |
 | Profit for the year | 1,060 | 1,060 | – |
-| Reported operating cash flow | | | +220 |
-| Total cash flow | | | – |
+| Reported operating cash flow | Not given | Not given | +220 |
+| Total cash flow | Not given | Not given | – |
 
 Debt, cash and profit for the year are unaffected.
 
@@ -47,7 +47,7 @@ The covenant requires EBITDA of at least 4 times finance costs (410). We comply 
 | Headroom in EBITDA | 505 | 325 |
 | Rise in finance costs before a breach | 126 | 81 |
 
-The table below tests both bases against the same illustrative shocks:
+What a breach would lead to depends on the loan agreement, which we have not seen. The table below tests both bases against the same illustrative shocks. A fall of 200 is about 10% of EBITDA, and a rise of 60 is about 15% of finance costs:
 
 | Illustrative scenario | Today | IFRS 18 |
 |---|---:|---:|
@@ -61,11 +61,15 @@ If the covenant follows the published accounts, the first test affected would be
 
 A minimum of 3.7 times is not a request for easier terms. It keeps roughly the proportional headroom the lender accepts today (4 × 1,965 ÷ 2,145 = 3.66).
 
-## 4. Budget and targets
+## 4. One EBITDA figure
 
-If the budget for the year starting 1 July 2027 stays in the old format, it cannot be compared with the published results. Targets or bonuses based on operating profit or EBITDA should be restated to leave out the investment income expected for that year (180 in 2026), or performance will seem to have fallen. We have not been told whether any bonus plan uses these measures.
+The new figure of 1,965 matches a subtotal that IFRS 18 lists, so it needs no special note [1, para 118(b)]. If Saher keeps quoting 2,145 in public, that figure is presumed to be a management-defined measure [1, paras 117–119]. It would then need its own explanation and reconciliation in the notes, in every annual and quarterly report [1, paras 122–123; 3, p. 43, citing IAS 34.16A(m)]. Two public figures would also invite questions about which one is right. That is the case for decision 2.
 
-## 5. Main risks
+## 5. Budget and targets
+
+If the budget for the year starting 1 July 2027 stays in the old format, it will not be like for like with the published results. Targets or bonuses based on operating profit or EBITDA should be restated to leave out the investment income expected for that year (180 in 2026), or performance will seem to have fallen. We have not been told whether any bonus plan uses these measures.
+
+## 6. Main risks
 
 | Risk | Response |
 |---|---|
@@ -74,12 +78,12 @@ If the budget for the year starting 1 July 2027 stays in the old format, it cann
 | Part of the tax charge falls outside IAS 12 and moves into operating profit [1, para 67] | Tax manager to confirm the 450 by 28 February 2027 |
 | Data for the comparative year is not captured | Tag the ledger back to 1 July 2026 by 31 March 2027 |
 
-## 6. What we could not verify
+## 7. What we could not verify
 
-- We have not seen the loan agreement, so we cannot say which EBITDA it uses or how often it is tested.
+- We have not seen the loan agreement, so we cannot say which EBITDA it uses, how often it is tested, or what a breach would trigger.
 - We have no estimate of the cost of the project, such as system changes and audit work. The committee may wish to ask for one.
 - We cannot say how the lender will respond.
-- The amended text of IAS 7 is behind a subscription. The paragraph number comes from audit firm guidance.
+- The amended texts of IAS 7 and IAS 34 are behind a subscription. Their paragraph numbers come from audit firm guidance.
 
 The full analysis is in the CFO paper, version 4.
 

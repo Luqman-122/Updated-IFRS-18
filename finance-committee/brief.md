@@ -16,7 +16,7 @@ A short paper that lets Saher's finance committee decide what to do about the lo
 
 ## Format
 
-- `ifrs18-finance-committee-paper.md`, then Word once final.
+- `ifrs18-finance-committee-paper` with its version number (.md), then Word once final.
 - 700 to 1,100 words, not counting references. Decisions first.
 - Numbered references with a paragraph or page, and a list of what could not be verified.
 
