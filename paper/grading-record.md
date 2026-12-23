@@ -71,3 +71,15 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 9.5 | Terms explained before use |
 
 **Average 9.5.** Still open: the independent ChatGPT review and the participant's own check of the key facts.
+
+## Round 6: critical review of v3, read as an outside reviewer
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.3 | Paragraph 55 is cited for the associate, but it deals with investing as a main business activity; paragraph 53 is enough. The tax rate for the vehicle gain is used without the paragraph that allows it (B141) |
+| Application to Saher | 9.0 | The covenant is tested for a fall in EBITDA only, not for a rise in finance costs. The new starting point for the cash flow statement is stated but not reconciled |
+| Usefulness to the CFO | 9.0 | The decisions appear only in section 7. No bridge or wording for investors. Judgements the auditor may challenge are not flagged |
+| Coverage | 9.5 | No change |
+| Clarity | 9.3 | The summary reports results but does not say what is being asked for |
+
+**Average 9.2.** Earlier rounds graded usefulness too generously.
