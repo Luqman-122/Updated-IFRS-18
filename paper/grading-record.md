@@ -95,3 +95,17 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 9.5 | The summary now says what is being asked for |
 
 **Average 9.5.** Still open: the independent ChatGPT review and the participant's own check of the key facts.
+
+## Round 8: v4 after the independent ChatGPT review
+
+ChatGPT graded v4 at **8.5**. Claude's regrade, taking its findings into account:
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.0 | Calls the paragraph 118(b) subtotal "EBITDA", although IFRS 18 does not define EBITDA |
+| Application to Saher | 8.8 | The finance cost definition in the covenant is not questioned, although 60 of the 410 is lease interest |
+| Usefulness to the CFO | 9.0 | No formal amendment step; the tax action is vague; measures are approved before the auditor's view |
+| Coverage | 9.0 | The IAS 8 disclosure in the June 2027 accounts is missing |
+| Clarity | 9.3 | "2026 by 30 April 2027" is unclear |
+
+**Average 9.0.** The earlier 9.5 for v4 was too generous.
