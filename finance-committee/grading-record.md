@@ -23,3 +23,14 @@ Grades are Claude's own, out of 10, against the areas in `brief.md`. They are no
 | Brevity and clarity | 9.5 | About 870 words, decisions first |
 
 **Average 9.5.** All five checks pass. Still open: an independent review.
+
+## Round 3: strict review of v2, read as a committee member
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.3 | The September 2027 quarterly requirement has no reference (it is IFRS 18 C4), and the S.R.O. date is only in the reference list |
+| Agreement with the CFO paper | 9.5 | All shared figures, dates and recommendations match v4 |
+| Decision value | 9.0 | Decision 2 is never justified: the paper does not say what happens if Saher keeps today's EBITDA. It does not say what a covenant breach would mean, or how severe the scenarios are |
+| Brevity and clarity | 9.2 | EBITDA is never spelled out, and two cells in the results table are blank without a reason |
+
+**Average 9.3.** Round 2 was too generous on decision value.
