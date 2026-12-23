@@ -59,3 +59,15 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 9.5 | No change |
 
 **Average 9.4.** One area is below 9.5.
+
+## Round 5: final (v3)
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.5 | Both round 4 points fixed. Not a 10: IAS 7 and IAS 34 paragraph numbers come from audit firm guidance |
+| Application to Saher | 9.5 | Totals and ratios recomputed after the edits. Not a 10: the split of depreciation and employee benefits is not available |
+| Usefulness to the CFO | 9.5 | Not a 10: the loan agreement has not been seen |
+| Coverage | 9.5 | All assignment points covered, within 2,000 to 3,000 words |
+| Clarity | 9.5 | Terms explained before use |
+
+**Average 9.5.** Still open: the independent ChatGPT review and the participant's own check of the key facts.

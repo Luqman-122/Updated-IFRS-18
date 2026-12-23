@@ -8,13 +8,13 @@
 
 ## 1. Summary
 
-IFRS 18 replaces IAS 1. It changes how profit is presented, not how much profit is earned. For Saher:
+IFRS 18 replaces IAS 1 [1, C8]. For Saher, it changes how profit is presented, not how much is earned:
 
-- Operating profit falls from 1,845 to 1,665, because income from deposits, T-bills and listed shares (180) moves to a new investing category. Profit before tax (1,510) and profit for the year (1,060) do not change.
+- Operating profit falls from 1,845 to 1,665, because income from deposits, T-bills and listed shares (180) moves to a new investing category [1, para 53]. Profit before tax (1,510) and profit for the year (1,060) do not change.
 - EBITDA falls from 2,145 to 1,965 if it is rebuilt on the new operating profit. Covenant cover falls from 5.2 times to 4.8 times finance costs, against a minimum of 4.
-- The first IFRS 18 annual statements are for the year ending 30 June 2028. The comparative is the year ending 30 June 2027, which is already half over.
-- Adjusted profit after tax moves into the notes to the financial statements, with a reconciliation, and so into the scope of the audit.
-- Reported operating cash flow rises by 220, with no change in total cash.
+- The first IFRS 18 annual statements are for the year ending 30 June 2028 [1, C1; 3]. The comparative is the year ending 30 June 2027, which is already half over.
+- Adjusted profit after tax moves into the notes to the financial statements, with a reconciliation [1, paras 122–123], and so into the scope of the audit.
+- Reported operating cash flow rises by 220, with no change in total cash (section 6).
 
 **The most urgent decision is the loan covenant.** Agree with the lender, before the comparative year closes on 30 June 2027, which EBITDA the covenant uses. Section 7 lists all six actions with owners and dates.
 
@@ -119,7 +119,7 @@ IFRS 18 does not define EBITDA. The IASB considered it, and instead listed "oper
 | Depreciation and amortisation | 300 | 300 |
 | **EBITDA** | **2,145** | **1,965** |
 
-If Saher adopts 1,965, the measure is the listed subtotal and needs no MPM note. If it keeps 2,145, the measure includes investment income of 180, is no longer the listed subtotal, and is presumed to be an MPM [1, paras 117–119].
+If Saher adopts 1,965, the measure is the listed subtotal and needs no MPM note. We were given no impairment losses for 2026. If any arise, they must be added back too, or the measure will no longer match the listed subtotal. If it keeps 2,145, the measure includes investment income of 180, is no longer the listed subtotal, and is presumed to be an MPM [1, paras 117–119].
 
 ### 5.2 Loan covenant
 
@@ -175,7 +175,7 @@ The owners and dates are our proposals.
 | | Action | Owner | By |
 |---|---|---|---|
 | 1 | **Covenant.** Read the EBITDA and accounting-change clauses, then agree the basis with the lender. Ask for the IFRS 18 basis with the minimum reset to about 3.7 times | Treasury, CFO | Clauses read 31 January 2027; agreed 30 June 2027 |
-| 2 | **EBITDA.** Adopt operating profit before depreciation and amortisation (the 1,965 basis) in all briefings, and explain the change once, with a bridge from 2,145 | CFO, investor relations | Decide 31 March 2027; use from the September 2027 quarter |
+| 2 | **EBITDA.** Adopt operating profit before depreciation, amortisation and IAS 36 impairments (the 1,965 basis) in all briefings, and explain the change once, with a bridge from 2,145 | CFO, investor relations | Decide 31 March 2027; use from the September 2027 quarter |
 | 3 | **Adjusted profit after tax.** Drop it unless investors rely on it. The adjustment is only about 21 after tax, against profit of 1,060, and it would need a reconciled note every quarter, and an audited one every year | CFO, audit committee | 31 March 2027 |
 | 4 | **Data.** Tag the ledger for investment income, exchange differences and the five nature expenses, back to 1 July 2026 | Financial controller, IT | 31 March 2027 |
 | 5 | **Tax.** Confirm that the whole 450 is income tax under IAS 12, and follow the IASB proposal | Tax manager | 28 February 2027 |
