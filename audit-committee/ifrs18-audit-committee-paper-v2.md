@@ -10,12 +10,12 @@
 
 ## 1. What we ask the committee to approve
 
-| | Decision | By |
-|---|---|---|
-| 1 | The classification judgements in section 4, subject to the auditor's view | 30 April 2027 |
-| 2 | EBITDA on the IFRS 18 basis as the one public figure, and the covenant approach recommended by the finance committee | 31 March 2027 |
-| 3 | Dropping adjusted profit after tax, unless investors rely on it | 31 March 2027 |
-| 4 | The transition plan and controls in sections 6 and 7 | 31 March 2027 |
+| | Decision | Owner | By |
+|---|---|---|---|
+| 1 | The classification judgements in section 4, subject to the auditor's view | Financial controller | 30 April 2027 |
+| 2 | EBITDA on the IFRS 18 basis as the one public figure, and the covenant approach recommended by the finance committee | CFO, Treasury | 31 March 2027 |
+| 3 | Dropping adjusted profit after tax, unless investors rely on it | CFO | 31 March 2027 |
+| 4 | The transition plan and controls in sections 6 and 7 | CFO | 31 March 2027 |
 
 **The finance committee** considers the covenant, the EBITDA measure and the budget. It passes the first two to this committee as recommendations. This committee decides how results are measured and disclosed.
 
@@ -25,8 +25,8 @@ IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [
 
 | Report | What is required |
 |---|---|
-| Annual accounts, 30 June 2027 | Still under IAS 1. Must disclose what is known about the likely effect of IFRS 18 [3, citing IAS 8 para 30] |
-| Quarterly report, September 2027 | First with the new subtotals [1, C4], with comparatives reconciled to IAS 1 [1, C5] |
+| Annual accounts, 30 June 2027 | Still under IAS 1. Must disclose what is known about the likely effect of IFRS 18 [3, section on the possible effect of issued standards, citing IAS 8 para 30] |
+| Quarterly report, September 2027 | First with the new subtotals [1, C4], with comparatives reconciled to IAS 1 [1, C5]. Performance measure disclosures also apply [4, p. 43, citing IAS 34.16A(m)] |
 | Annual accounts, 30 June 2028 | First full IFRS 18 accounts, with each comparative line reconciled to the IAS 1 amount [1, C3] |
 
 ## 3. Effect on the results
@@ -51,16 +51,18 @@ Profit does not change. Reported operating cash flow rises by 220, because inter
 | Item | Amount | Our classification | Basis | If the auditor disagrees |
 |---|---:|---|---|---|
 | Deposits, T-bills and listed shares | 180 | Investing | [1, para 53] | Operating profit up to 180 higher |
-| Share of profit of associate | 75 | Investing | [1, para 53] | No realistic alternative |
-| Gain on vehicles | 30 | Operating | [1, B60(a)] | No realistic alternative |
+| Share of profit of associate | 75 | Investing | [1, para 53] | None identified |
+| Gain on vehicles | 30 | Operating | [1, B60(a)] | None identified |
 | Scrap sales | 100 | Operating, separate line | [1, para 52] | Gross profit up to 100 higher; operating profit unchanged |
-| Workers' funds (WPPF and WWF) | (70) | Operating | [1, paras 52 and 67] | Operating profit 70 higher |
+| Workers' Profit Participation Fund and Workers' Welfare Fund | (70) | Operating | [1, paras 52 and 67] | Operating profit 70 higher |
 | Exchange loss on supplier | (25) | Operating | [1, B65] | Operating profit 25 higher |
 | Taxation | (450) | Income taxes | [1, para 67] | Operating profit lower by any charge outside IAS 12 |
 
 All of these rest on one starting point: that Saher does not invest, or lend to customers, as a main business [1, para 49].
 
-The tax line is the least certain. Only income tax under IAS 12 belongs in the income taxes category [1, para 67], and we have not confirmed that the whole 450 qualifies. In December 2026 the IASB proposed letting some substitute tax charges stay in that category [5]. It is only a proposal.
+**Effect on the covenant.** Most alternatives would raise EBITDA, so our judgements are the cautious ones. Tax is the exception: any part of the 450 that moves into operating profit cuts EBITDA by the same amount. On the IFRS 18 basis the headroom is 325, so a move of more than that would breach the covenant at its present minimum of 4 times.
+
+The tax line is therefore both the least certain and the most sensitive. Only income tax under IAS 12 belongs in the income taxes category [1, para 67], and we have not confirmed that the whole 450 qualifies. In December 2026 the IASB proposed letting some substitute tax charges stay in that category [5]. It is only a proposal.
 
 ## 5. New disclosures
 
@@ -68,7 +70,7 @@ The tax line is the least certain. Only income tax under IAS 12 belongs in the i
 - **Expenses by nature.** Depreciation (280), amortisation (20), employee benefits (1,150) and inventory write-downs (45) must be shown by line [1, para 83]. The split is not yet available for depreciation and employee benefits.
 - **"Other" lines.** The label is allowed only when nothing more informative fits [1, B25]. Today's "other income" (310) and "other expenses" (95) will be split.
 
-Because these are in the notes, they come within the audit.
+Because these are in the notes, they come within the annual audit.
 
 ## 6. Risks and controls
 
@@ -88,7 +90,11 @@ Because these are in the notes, they come within the audit.
 | Tag the ledger; approve the measures | Financial controller, CFO | 31 March 2027 |
 | Restate 2026 and agree judgements with the auditor | Financial controller | 30 April 2027 |
 | Agree the covenant basis with the lender | Treasury, CFO | 30 June 2027 |
+| Committee reviews the draft IFRS 18 disclosure for the June 2027 accounts | CFO | 31 July 2027 |
 | Restate each quarter of the comparative year | Financial controller | 31 August 2027 |
+| Committee reviews a mock September 2027 quarterly report | CFO | 15 September 2027 |
+
+The two committee reviews are new proposals in this paper. We also suggest a short progress report at every meeting until June 2028.
 
 ## 8. Questions for the auditor
 
@@ -99,8 +105,9 @@ Because these are in the notes, they come within the audit.
 ## 9. What we could not verify
 
 - The auditor's view has not been obtained.
-- We have not seen the loan agreement.
-- The amended texts of IAS 7 and IAS 8 are behind a subscription. We cite them through other published documents.
+- We have not seen the loan agreement, so we cannot say which EBITDA the covenant uses today.
+- We do not know whether the 450 includes minimum or final tax charges.
+- The amended texts of IAS 7, IAS 8 and IAS 34 are behind a subscription. We cite them through other published documents.
 
 The full analysis is in the CFO paper, version 4.
 
