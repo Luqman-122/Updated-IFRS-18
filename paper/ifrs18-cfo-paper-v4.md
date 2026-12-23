@@ -16,7 +16,15 @@ IFRS 18 replaces IAS 1 [1, C8]. For Saher, it changes how profit is presented, n
 - Adjusted profit after tax moves into the notes to the financial statements, with a reconciliation [1, paras 122–123], and so into the scope of the audit.
 - Reported operating cash flow rises by 220, with no change in total cash (section 6).
 
-**The most urgent decision is the loan covenant.** Agree with the lender, before the comparative year closes on 30 June 2027, which EBITDA the covenant uses. Section 7 lists all six actions with owners and dates.
+**Three decisions are needed from you:**
+
+| Decision | Our recommendation | By |
+|---|---|---|
+| Which EBITDA should the loan covenant use? This is the most urgent | Use the IFRS 18 basis, with the minimum reset from 4 to about 3.7 times | 30 June 2027 |
+| Which EBITDA should investors see? | One figure everywhere, on the IFRS 18 basis | 31 March 2027 |
+| Should Saher keep adjusted profit after tax? | Drop it, unless investors rely on it | 31 March 2027 |
+
+Section 7 gives the full action list with owners.
 
 ## 2. Why the standard was issued, and when it applies
 
@@ -87,13 +95,19 @@ The reasons for each judgement are:
 |---|---:|---|---|
 | Profit on deposits and T-bills | 140 | Investing | Cash equivalents and assets that earn a return largely on their own [1, para 53, B46–B47] |
 | Dividends from listed shares | 40 | Investing | Same [1, para 53, B46–B47] |
-| Share of profit of associate | 75 | Investing | Associates are in the investing category [1, para 53, para 55] |
+| Share of profit of associate | 75 | Investing | Associates are in the investing category [1, para 53] |
 | Gain on disposal of vehicles | 30 | Operating | Disposal gains on property, plant and equipment [1, B60(a)] |
 | Scrap sales | 100 | Operating | Default category [1, para 52] |
 | WPPF and WWF | (70) | Operating | Not income tax under IAS 12, so default category [1, paras 52 and 67] |
 | Exchange loss on supplier balance | (25) | Operating | Follows the item that caused it, here purchases [1, B65] |
 | Interest on borrowings | (350) | Financing | Liabilities that only raise finance [1, paras 59–60] |
 | Interest on leases | (60) | Financing | [1, B54(c)] |
+
+**Judgements to agree with the auditor.** Most lines follow directly from the standard. Three depend on facts we have assumed:
+
+- **Scrap sales (100).** We show them as a separate operating line. If scrap arises from handling stock, the auditor may prefer it within cost of sales. Operating profit would not change, but gross profit would.
+- **Exchange loss (25).** We assume the supplier balance is for goods. If it is a loan in substance, the loss would move to financing and operating profit would rise by 25.
+- **Main business activity.** We assume Saher does not invest, or lend to customers, as a main business. If it did, some investment income would stay in operating profit [1, para 49].
 
 **Expenses by nature.** Saher keeps its presentation by function, so it needs the note described in section 3 [1, para 83]. The totals are known, but the split by line is not complete:
 
@@ -105,7 +119,7 @@ The reasons for each judgement are:
 | Impairment losses | None given | – | – | – |
 | Inventory write-downs | 45 | 45 | – | – |
 
-**A tax point to watch.** Only income tax under IAS 12 belongs in the income taxes category [1, para 67]. If any of the 450 is a minimum or final tax charge outside IAS 12, it would move into operating profit and reduce EBITDA. In December 2026 the IASB proposed letting some charges stay in the income taxes category, but only where the law makes a company pay either the income tax or the substitute charge [9]. This is a proposal and cannot be relied on yet.
+**A tax point to watch.** Only income tax under IAS 12 belongs in the income taxes category [1, para 67]. If any of the 450 is a minimum or final tax charge outside IAS 12, it would move into operating profit and reduce EBITDA. Every 10 moved would cut covenant cover by about 0.02 times. In December 2026 the IASB proposed letting some charges stay in the income taxes category, but only where the law makes a company pay either the income tax or the substitute charge [9]. This is a proposal and cannot be relied on yet.
 
 ## 5. Effect on EBITDA, the covenant and investor briefings
 
@@ -118,6 +132,15 @@ IFRS 18 does not define EBITDA. The IASB considered it, and instead listed "oper
 | Operating profit | 1,845 | 1,665 |
 | Depreciation and amortisation | 300 | 300 |
 | **EBITDA** | **2,145** | **1,965** |
+
+The bridge for investors is short, because only investment income moves:
+
+| EBITDA bridge | Rs million |
+|---|---:|
+| EBITDA as reported today | 2,145 |
+| Less: profit on bank deposits and T-bills | (140) |
+| Less: dividends from listed shares | (40) |
+| **EBITDA on the IFRS 18 basis** | **1,965** |
 
 If Saher adopts 1,965, the measure is the listed subtotal and needs no MPM note. We were given no impairment losses for 2026. If any arise, they must be added back too, or the measure will no longer match the listed subtotal. If it keeps 2,145, the measure includes investment income of 180, is no longer the listed subtotal, and is presumed to be an MPM [1, paras 117–119].
 
@@ -133,7 +156,14 @@ The covenant requires EBITDA of at least 4 times finance costs.
 | Minimum EBITDA (4 × 410) | 1,640 | 1,640 |
 | **Headroom** | **505** | **325** |
 
-Saher still complies, but headroom falls by 36% with no change in the business. On today's basis EBITDA could fall by 23.5% before a breach; on the IFRS 18 basis, by only 16.5%.
+Saher still complies, but headroom falls by 36% with no change in the business. The margin for error shrinks in both directions:
+
+| Change that would cause a breach | Today's basis | IFRS 18 basis |
+|---|---:|---:|
+| Fall in EBITDA, finance costs unchanged | 23.5% | 16.5% |
+| Rise in finance costs, EBITDA unchanged | 126 (30.8%) | 81 (19.8%) |
+
+If the agreement follows the published accounts, the new basis would first affect a test on the September 2027 quarter or the June 2028 year end, depending on how often the covenant is tested.
 
 Which column applies depends on the wording of the loan agreement, which we have not seen. There are three outcomes:
 
@@ -145,7 +175,7 @@ Which column applies depends on the wording of the loan agreement, which we have
 
 ### 5.3 Investor briefings
 
-Adjusted profit after tax is used publicly, reflects management's view and is not an IFRS subtotal, so it is an MPM [1, para 117]. It will need a note with a reconciliation. The gain of 30 is removed net of tax. Saher's tax on the gain is not given; at the overall effective rate (450 ÷ 1,510 = 29.8%) it would be about 9. The reconciliation would look like this:
+Adjusted profit after tax is used publicly, reflects management's view and is not an IFRS subtotal, so it is an MPM [1, para 117]. It will need a note with a reconciliation. The gain of 30 is removed net of tax. Saher's tax on the gain is not given; at the overall effective rate (450 ÷ 1,510 = 29.8%) it would be about 9. The standard allows the statutory rate, a reasonable allocation or a more appropriate method [1, B141]. The reconciliation would look like this:
 
 | Illustrative reconciliation | Rs million |
 |---|---:|
@@ -166,7 +196,11 @@ The note must also say how the tax effect was worked out [1, para 123(e)]. Dropp
 | Dividends paid | (300) | Financing | Financing | – |
 | **Net effect** | | | | **+220** |
 
-Reported operating cash flow rises by 220. Investing rises by 175 and financing falls by 395, so total cash flow does not change. Interest paid (395) differs from the interest expense (410) because one is cash and the other is the charge for the year. Investors should be told that this is presentation, not better cash generation.
+The statement will also start from operating profit (1,665) instead of profit before taxation (1,510). The difference of 155 is finance costs of 410 less investing income of 255.
+
+Reported operating cash flow rises by 220. Investing rises by 175 and financing falls by 395, so total cash flow does not change. Interest paid (395) differs from the interest expense (410) because one is cash and the other is the charge for the year.
+
+**Suggested wording for investors:** "From the September 2027 quarter we report under IFRS 18. Income from deposits and investments is now shown outside operating profit, and interest paid is shown outside operating cash flow. On 2026 figures, this lowers operating profit and EBITDA by Rs 180 million and raises operating cash flow by Rs 220 million. Profit for the year and total cash do not change."
 
 ## 7. Recommendations
 
