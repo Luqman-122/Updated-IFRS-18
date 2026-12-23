@@ -109,3 +109,15 @@ ChatGPT graded v4 at **8.5**. Claude's regrade, taking its findings into account
 | Clarity | 9.3 | "2026 by 30 April 2027" is unclear |
 
 **Average 9.0.** The earlier 9.5 for v4 was too generous.
+
+## Round 9: final grades for v5, after the ChatGPT review
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.3 | OPDAI named and defined correctly; all 11 references cited. **Below 9.5:** the IAS 7 and IAS 34 paragraph numbers come from audit firm guidance, and the participant has not yet opened the key IFRS 18 paragraphs listed in section 8 |
+| Application to Saher | 9.5 | Finance cost definition tested (6.13 and 5.61 times without lease interest); cash flow effects net to nil across three categories; all figures recomputed by script |
+| Usefulness to the CFO | 9.5 | Formal amendment, specific tax action, auditor's view before decisions, nine dated actions with owners |
+| Coverage | 9.5 | June 2027 disclosure added; all assignment points covered in 2,978 words |
+| Clarity | 9.5 | One name for each measure; dry run wording corrected |
+
+**Average 9.5 (9.46).** One area is below 9.5. The gap closes when the participant has checked the listed paragraphs, or accepts it in the chat.
