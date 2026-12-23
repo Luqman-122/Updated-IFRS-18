@@ -23,3 +23,27 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 8.5 | Clear order, but WPPF and WWF are never spelled out |
 
 **Average 7.8.** Every area is below 9.5.
+
+## Round 2: after the first set of changes
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.0 | All nine references are cited and pinpointed. But action 3 calls the quarterly note "audited", which is wrong for quarterly accounts, and section 8 does not say how the IFRS 18 text was read |
+| Application to Saher | 9.0 | All totals agree by script. But section 4 calls its table the C3 reconciliation, when it is for 2026 and only shows the format |
+| Usefulness to the CFO | 9.5 | Six actions with owners and dates, three covenant options and a stated preference |
+| Coverage | 9.5 | All assignment points covered in about 2,300 words |
+| Clarity | 9.0 | WPPF and WWF appear in the table before they are explained; one paragraph 83 mention has no reference |
+
+**Average 9.2.** Three areas are below 9.5.
+
+## Round 3: final
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.5 | The "audited" error is fixed. Section 8 states how the sources were read and which paragraphs to open. Not a 10: paragraph numbers for IAS 7 and IAS 34 come from audit firm guidance |
+| Application to Saher | 9.5 | Totals, cover (5.23 and 4.79), headroom (505 and 325) and cash flow effect (+220, net nil) recomputed by script. Not a 10: the split of depreciation and employee benefits by function is not available |
+| Usefulness to the CFO | 9.5 | Decision, deadline and owner are clear. Not a 10: the loan agreement has not been seen |
+| Coverage | 9.5 | All assignment points covered, within 2,000 to 3,000 words |
+| Clarity | 9.5 | Terms are explained before use and used the same way |
+
+**Average 9.5.** Still open: an independent review by ChatGPT (which should not be shown these grades) and the participant's own check of the key facts.

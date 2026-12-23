@@ -36,7 +36,7 @@ IFRS 18 applies to annual periods beginning on or after 1 January 2027. Earlier 
 
 The figures in this paper are for the year ended 30 June 2026. They show the likely effect; they are not the comparative that Saher will publish.
 
-**What must be reconciled.** In the first annual statements, Saher must reconcile each line of the statement of profit or loss for the comparative year, from the amount reported under IAS 1 to the restated amount [1, C3]. The same is needed for the comparative periods in the first-year quarterly reports [1, C5]. Those quarterly reports must also show the new required subtotals from the start, before any annual IFRS 18 statements exist [1, C4]. The September 2027 quarter is therefore the real deadline, not June 2028.
+**What must be reconciled.** In the first annual statements, Saher must reconcile each line of the statement of profit or loss for the comparative year, from the amount reported under IAS 1 to the restated amount [1, C3]. The same is needed for the comparative periods in the first-year quarterly reports [1, C5]. Those quarterly reports must also show the new required subtotals from the start, before any annual IFRS 18 statements exist [1, C4]. The September 2027 quarter is therefore the real deadline, not June 2028. Its comparative quarter, July to September 2026, has already closed.
 
 ## 3. The main changes
 
@@ -51,6 +51,8 @@ The figures in this paper are for the year ended 30 June 2026. They show the lik
 **Cash flow statement (IAS 7).** The indirect method must start from operating profit [7; 6, section 5.1, citing IAS 7.18(b)]. Saher starts from profit before taxation today. For a company like Saher, interest and dividends paid are financing cash flows, and interest and dividends received are investing cash flows [5, p. 42, citing IAS 7.33A and 34A].
 
 ## 4. Saher's restated statement of profit or loss
+
+WPPF is the Workers' Profit Participation Fund and WWF is the Workers' Welfare Fund. Brackets show expenses or reductions.
 
 | Line item | IAS 1 today | Move | IFRS 18 | Category |
 |---|---:|---:|---:|---|
@@ -77,9 +79,9 @@ The figures in this paper are for the year ended 30 June 2026. They show the lik
 | Taxation | (450) | – | (450) | Income taxes |
 | **Profit for the year** | **1,060** | **–** | **1,060** | |
 
-The published statement will show only the IFRS 18 column. The other columns are the line-by-line reconciliation that C3 requires for the comparative year. The two "other" lines are split because each has a more informative label available [1, B25].
+The published statement will show only the IFRS 18 column. The other columns show the format of the line-by-line reconciliation that Saher must publish for the year ending 30 June 2027 [1, C3]. The two "other" lines are split because each has a more informative label available [1, B25].
 
-WPPF is the Workers' Profit Participation Fund and WWF is the Workers' Welfare Fund. The reasons for each judgement are:
+The reasons for each judgement are:
 
 | Item | Amount | Category | Basis |
 |---|---:|---|---|
@@ -93,7 +95,7 @@ WPPF is the Workers' Profit Participation Fund and WWF is the Workers' Welfare F
 | Interest on borrowings | (350) | Financing | Liabilities that only raise finance [1, paras 59–60] |
 | Interest on leases | (60) | Financing | [1, B54(c)] |
 
-**Expenses by nature.** Saher keeps its presentation by function, so it needs the note required by paragraph 83. The totals are known, but the split by line is not complete:
+**Expenses by nature.** Saher keeps its presentation by function, so it needs the note described in section 3 [1, para 83]. The totals are known, but the split by line is not complete:
 
 | Nature | Total | Cost of sales | Distribution | Administrative |
 |---|---:|---:|---:|---:|
@@ -174,7 +176,7 @@ The owners and dates are our proposals.
 |---|---|---|---|
 | 1 | **Covenant.** Read the EBITDA and accounting-change clauses, then agree the basis with the lender. Ask for the IFRS 18 basis with the minimum reset to about 3.7 times | Treasury, CFO | Clauses read 31 January 2027; agreed 30 June 2027 |
 | 2 | **EBITDA.** Adopt operating profit before depreciation and amortisation (the 1,965 basis) in all briefings, and explain the change once, with a bridge from 2,145 | CFO, investor relations | Decide 31 March 2027; use from the September 2027 quarter |
-| 3 | **Adjusted profit after tax.** Drop it unless investors rely on it. The adjustment is only about 21 after tax, against profit of 1,060, and an audited note would be needed every quarter and year | CFO, audit committee | 31 March 2027 |
+| 3 | **Adjusted profit after tax.** Drop it unless investors rely on it. The adjustment is only about 21 after tax, against profit of 1,060, and it would need a reconciled note every quarter, and an audited one every year | CFO, audit committee | 31 March 2027 |
 | 4 | **Data.** Tag the ledger for investment income, exchange differences and the five nature expenses, back to 1 July 2026 | Financial controller, IT | 31 March 2027 |
 | 5 | **Tax.** Confirm that the whole 450 is income tax under IAS 12, and follow the IASB proposal | Tax manager | 28 February 2027 |
 | 6 | **Dry run.** Restate the year ended 30 June 2026 in full, agree the judgements in section 4 with the auditor, then restate each quarter of the comparative year | Financial controller | 2026 by 30 April 2027; comparative by 31 August 2027 |
@@ -183,6 +185,7 @@ The audit committee should be asked to approve actions 1 to 3.
 
 ## 8. What we could not verify
 
+- **IFRS 18 paragraph references.** We read the IASB's online text through a research tool that summarises each paragraph. Before relying on them, open these in the standard: paragraphs 53, 118 and 123, B60, B65, and C3 to C5.
 - **Loan agreement.** We have not seen its wording, so we cannot say which EBITDA applies today.
 - **IAS 7 and IAS 34.** The full amended texts are behind a subscription. We rely on the IASB's public summary pages, and take the paragraph numbers from audit firm guidance.
 - **EBITDA reasoning (BC363–BC366).** We read an excerpt, not the full passage.
