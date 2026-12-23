@@ -83,3 +83,15 @@ Grades are Claude's own, out of 10. They are not an independent review.
 | Clarity | 9.3 | The summary reports results but does not say what is being asked for |
 
 **Average 9.2.** Earlier rounds graded usefulness too generously.
+
+## Round 7: final (v4)
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.5 | Paragraph 55 removed and B141 added. Not a 10: IAS 7 and IAS 34 paragraph numbers come from audit firm guidance |
+| Application to Saher | 9.5 | Covenant tested in both directions (16.5% fall in EBITDA, 81 rise in finance costs); cash flow starting point reconciled (155). Figures recomputed by script. Not a 10: the split of depreciation and employee benefits is not available |
+| Usefulness to the CFO | 9.5 | Three decisions with dates on page 1, an EBITDA bridge, investor wording and three judgements for the auditor. Not a 10: the loan agreement has not been seen |
+| Coverage | 9.5 | All assignment points covered, in about 2,800 words |
+| Clarity | 9.5 | The summary now says what is being asked for |
+
+**Average 9.5.** Still open: the independent ChatGPT review and the participant's own check of the key facts.

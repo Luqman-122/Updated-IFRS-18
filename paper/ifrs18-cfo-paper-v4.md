@@ -106,7 +106,7 @@ The reasons for each judgement are:
 **Judgements to agree with the auditor.** Most lines follow directly from the standard. Three depend on facts we have assumed:
 
 - **Scrap sales (100).** We show them as a separate operating line. If scrap arises from handling stock, the auditor may prefer it within cost of sales. Operating profit would not change, but gross profit would.
-- **Exchange loss (25).** We assume the supplier balance is for goods. If it is a loan in substance, the loss would move to financing and operating profit would rise by 25.
+- **Exchange loss (25).** We assume the supplier balance is for goods. If it is a loan in substance, the loss would move to financing [1, B65] and operating profit would rise by 25.
 - **Main business activity.** We assume Saher does not invest, or lend to customers, as a main business. If it did, some investment income would stay in operating profit [1, para 49].
 
 **Expenses by nature.** Saher keeps its presentation by function, so it needs the note described in section 3 [1, para 83]. The totals are known, but the split by line is not complete:
@@ -142,7 +142,7 @@ The bridge for investors is short, because only investment income moves:
 | Less: dividends from listed shares | (40) |
 | **EBITDA on the IFRS 18 basis** | **1,965** |
 
-If Saher adopts 1,965, the measure is the listed subtotal and needs no MPM note. We were given no impairment losses for 2026. If any arise, they must be added back too, or the measure will no longer match the listed subtotal. If it keeps 2,145, the measure includes investment income of 180, is no longer the listed subtotal, and is presumed to be an MPM [1, paras 117–119].
+If Saher adopts 1,965, the measure is the listed subtotal and needs no MPM note. We were given no impairment losses for 2026. If any arise, they must be added back too, or the measure will no longer match the listed subtotal. If Saher keeps 2,145, the measure includes investment income of 180, is no longer the listed subtotal, and is presumed to be an MPM [1, paras 117–119].
 
 ### 5.2 Loan covenant
 
@@ -200,7 +200,7 @@ The statement will also start from operating profit (1,665) instead of profit be
 
 Reported operating cash flow rises by 220. Investing rises by 175 and financing falls by 395, so total cash flow does not change. Interest paid (395) differs from the interest expense (410) because one is cash and the other is the charge for the year.
 
-**Suggested wording for investors:** "From the September 2027 quarter we report under IFRS 18. Income from deposits and investments is now shown outside operating profit, and interest paid is shown outside operating cash flow. On 2026 figures, this lowers operating profit and EBITDA by Rs 180 million and raises operating cash flow by Rs 220 million. Profit for the year and total cash do not change."
+**Suggested wording for investors:** "From the September 2027 quarter we report under IFRS 18. Income from deposits and investments is now shown outside operating profit, and interest and dividend cash flows are shown outside operating cash flow. On 2026 figures, this lowers operating profit and EBITDA by Rs 180 million and raises operating cash flow by Rs 220 million. Profit for the year and total cash do not change."
 
 ## 7. Recommendations
 
