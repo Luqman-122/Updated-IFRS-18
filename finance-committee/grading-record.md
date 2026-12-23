@@ -12,3 +12,14 @@ Grades are Claude's own, out of 10, against the areas in `brief.md`. They are no
 | Brevity and clarity | 9.0 | Decisions first and easy to follow, but 664 words is below the brief's range (check 5 fails) |
 
 **Average 8.5.** Every area is below 9.5.
+
+## Round 2: final (v2)
+
+| Area | Grade | Evidence |
+|---|---:|---|
+| Accuracy and citations | 9.5 | EBITDA effect stated as conditional; +220 fully explained (395 less 175). Not a 10: the IAS 7 paragraph number comes from audit firm guidance |
+| Agreement with the CFO paper | 9.5 | Shared figures, dates and recommendations match v4, and the audit committee's role is stated. Not a 10: the budget decision and the 3.75 limit are new here |
+| Decision value | 9.5 | Three decisions with dates, a fallback and a negotiating limit tied to the stress test. Not a 10: the loan agreement has not been seen |
+| Brevity and clarity | 9.5 | About 870 words, decisions first |
+
+**Average 9.5.** All five checks pass. Still open: an independent review.

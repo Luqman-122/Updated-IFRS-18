@@ -16,7 +16,7 @@
 | 2 | Adopt one EBITDA figure for investors and internal targets, on the IFRS 18 basis, and for the lender too unless the fallback is used | 31 March 2027 |
 | 3 | Prepare the budget for the year starting 1 July 2027 in the IFRS 18 format | 31 March 2027 |
 
-**Why now:** under a new accounting standard, investment income no longer counts in operating profit. If EBITDA is rebuilt on that basis, it falls by 180 with no change in the business, and our loan covenant depends on EBITDA.
+**Why now:** under a new accounting standard, investment income no longer counts in operating profit [1, para 53]. If EBITDA is rebuilt on that basis, it falls by 180 with no change in the business, and our loan covenant depends on EBITDA.
 
 **Role of the audit committee.** The CFO paper asks the audit committee to approve the covenant approach, the EBITDA measure and the proposal to drop adjusted profit after tax. This committee's decisions on 1 and 2 should therefore go to it as recommendations. Decision 3 is for this committee alone.
 
@@ -55,7 +55,7 @@ The table below tests both bases against the same illustrative shocks:
 | Finance costs rise by 60 | 4.56 times | 4.18 times |
 | Both together | 4.14 times | **3.76 times** |
 
-If both happen together, Saher would pass on today's basis and breach on the IFRS 18 basis. The trading result is the same in both columns; only the measurement differs. With the minimum reset to 3.7 times, Saher would comply, though narrowly. Above 3.75 times it would have almost no margin, which is why decision 1 sets that limit.
+If both happen together, Saher would pass on today's basis and breach on the IFRS 18 basis. The trading result is the same in both columns; only the measurement differs. With the minimum reset to 3.7 times, Saher would comply, though narrowly. A higher minimum than 3.75 times would leave almost nothing to spare in this scenario, which is why decision 1 sets that limit.
 
 If the covenant follows the published accounts, the first test affected would be the September 2027 quarter or the June 2028 year end, depending on how often it is tested.
 
