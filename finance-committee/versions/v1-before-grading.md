@@ -1,0 +1,87 @@
+# IFRS 18: decisions for the finance committee
+
+**For:** Finance Committee, Saher Distributors Limited
+
+**From:** Chief Financial Officer
+
+**Date:** 23 December 2026
+
+**Amounts:** Rs million, year ended 30 June 2026. Saher is a fictional company. Restated figures are our own analysis.
+
+## 1. What we ask the committee to approve
+
+| | Decision | By |
+|---|---|---|
+| 1 | Authorise the CFO to agree with the lender that the covenant uses the IFRS 18 basis, with the minimum reset from 4 to about 3.7 times. Fallback: keep today's definition in the agreement | 30 June 2027 |
+| 2 | Adopt one EBITDA figure for lenders, investors and internal targets, on the IFRS 18 basis | 31 March 2027 |
+| 3 | Prepare the budget for the year starting 1 July 2027 in the IFRS 18 format | 31 March 2027 |
+
+**Why now:** a new accounting standard lowers our reported EBITDA by 180 with no change in the business. Our loan covenant is based on EBITDA.
+
+## 2. What is changing
+
+IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [1, C1 and C8]. SECP has notified it for Pakistan through S.R.O. 2444(I)/2025 [2]. Saher's first quarterly report under it is for September 2027, and its first annual statements are for the year ending 30 June 2028. The year now in progress must be restated as the comparative [1, C2–C3].
+
+Income from deposits, T-bills and listed shares moves out of operating profit into a new investing category [1, para 53]. Interest paid moves out of operating cash flow into financing [3, p. 42, citing IAS 7.34A].
+
+| | Today | IFRS 18 | Change |
+|---|---:|---:|---:|
+| Operating profit | 1,845 | 1,665 | (180) |
+| EBITDA | 2,145 | 1,965 | (180) |
+| Profit before taxation | 1,510 | 1,510 | – |
+| Profit for the year | 1,060 | 1,060 | – |
+| Reported operating cash flow | | | +220 |
+| Total cash flow | | | – |
+
+Debt, cash and profit for the year are unaffected.
+
+## 3. The loan covenant
+
+The covenant requires EBITDA of at least 4 times finance costs (410). We comply on both bases, but with less room.
+
+| | Today | IFRS 18 |
+|---|---:|---:|
+| Cover | 5.23 times | 4.79 times |
+| Headroom in EBITDA | 505 | 325 |
+| Rise in finance costs before a breach | 126 | 81 |
+
+The table below tests both bases against the same illustrative shocks:
+
+| Illustrative scenario | Today | IFRS 18 |
+|---|---:|---:|
+| EBITDA falls by 200 | 4.74 times | 4.30 times |
+| Finance costs rise by 60 | 4.56 times | 4.18 times |
+| Both together | 4.14 times | **3.76 times** |
+
+If both happen together, Saher would pass on today's basis and breach on the IFRS 18 basis. Accounting alone would cause the breach. With the minimum reset to 3.7 times, Saher would still comply.
+
+A minimum of 3.7 times is not a request for easier terms. It keeps roughly the proportional headroom the lender accepts today (4 × 1,965 ÷ 2,145 = 3.66).
+
+## 4. Budget and targets
+
+If the budget for the year starting 1 July 2027 stays in the old format, it cannot be compared with the published results. Targets or bonuses based on operating profit or EBITDA should be reset by the same 180, or performance will seem to have fallen. We have not been told whether any bonus plan uses these measures.
+
+## 5. Main risks
+
+| Risk | Response |
+|---|---|
+| The lender refuses to reset the minimum | Use the fallback: keep today's definition and report a second EBITDA to the lender |
+| Investors read lower EBITDA as weaker trading | Publish a one-time bridge from 2,145 to 1,965 |
+| Part of the tax charge falls outside IAS 12 and moves into operating profit [1, para 67] | Tax manager to confirm the 450 by 28 February 2027 |
+| Data for the comparative year is not captured | Tag the ledger back to 1 July 2026 by 31 March 2027 |
+
+## 6. What we could not verify
+
+- We have not seen the loan agreement, so we cannot say which EBITDA it uses or how often it is tested.
+- We have not estimated the cost of the project.
+- The amended text of IAS 7 is behind a subscription. The paragraph number comes from audit firm guidance.
+
+The full analysis is in the CFO paper, version 4.
+
+## References
+
+1. IASB, *IFRS 18 Presentation and Disclosure in Financial Statements*, issued April 2024. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
+2. SECP, S.R.O. 2444(I)/2025, 12 December 2025. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
+3. Moore Global, *IFRS 18 Guidance*, September 2026. https://www.moore-global.com/wp-content/uploads/2026/09/Moore-IFRS-18-Guidance_0160926.pdf
+
+All sources were accessed on 23 December 2026.
